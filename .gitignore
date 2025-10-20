@@ -1,0 +1,71 @@
+# Oracle APEX - Sistema de Registro de Asistencia Estudiantil
+# Archivos a ignorar en el control de versiones
+
+# Archivos temporales de Oracle
+*.tmp
+*.temp
+*.log
+*.trc
+*.aud
+
+# Archivos de backup de base de datos
+*.dmp
+*.bak
+*.backup
+
+# Archivos de configuración local
+config.ini
+local_settings.sql
+
+# Archivos de sesión APEX
+apex_session.sql
+apex_debug.sql
+
+# Archivos de exportación temporal
+temp_export.sql
+temp_import.sql
+
+# Archivos de logs
+logs/
+*.log
+
+# Archivos de sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archivos de IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Archivos de compilación
+*.o
+*.obj
+*.exe
+
+# Archivos de documentación temporal
+temp_docs/
+draft_*.md
+
+# Archivos de prueba temporal
+test_*.sql
+temp_*.sql
+
+# Archivos de configuración de usuario
+user_config.sql
+personal_settings.sql
+
+# Archivos de datos sensibles
+sensitive_data.sql
+passwords.sql
+credentials.sql
+
+# Archivos de cache
+cache/
+*.cache
+
+# Archivos de exportación de APEX temporal
+apex_export_temp/
+temp_apex_export.sql
