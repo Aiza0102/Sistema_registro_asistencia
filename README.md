@@ -3,10 +3,8 @@
 ## Información del Proyecto
 
 **Desarrollado por:** ISAAC DANIEL CASTELLAR USTA  
-**Email:** icastellar@utb.edu.co  
+**Email:** icastellar@utb.edu.co  - icastellar0102@gmail.com
 **Fecha:** Octubre 2024  
-**Versión:** 1.0  
-**Tecnología:** Oracle APEX
 
 ## Descripción del Proyecto
 
@@ -29,7 +27,6 @@ Registro de Asistencia Estudiantil/
 │   └── 03_create_sequences.sql
 ├── apex/
 │   ├── Sistema_Registro_Asistencia.sql
-│   └── apex_objects/
 ├── documentation/
 │   ├── installation_guide.md
 │   ├── technical_documentation.md
@@ -213,4 +210,4 @@ Registro de Asistencia Estudiantil/
 
 ## Contacto
 
-Para consultas sobre este proyecto, contactar a: icastellar@utb.edu.co
+Para consultas sobre este proyecto, contactar a: icastellar@utb.edu.co - icastellar0102@gmail.com
